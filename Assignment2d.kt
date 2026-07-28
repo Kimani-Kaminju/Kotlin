@@ -1,5 +1,6 @@
 fun main(){  
-    fun findMinMax() {
+    
+    fun findSmLg() {
         val number1 = 20
         val number2 = 10
         
@@ -9,7 +10,7 @@ fun main(){
         println("The largest number is: $largest")
         println("The smallest number is: $smallest")
     }
-    findMinMax()
+    findSmLg()
 } 
 
 

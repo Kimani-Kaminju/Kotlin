@@ -1,0 +1,27 @@
+//inheritance in kotlin
+
+open class Animal{
+    //properties
+    var name = "Name"
+
+    fun walk(){
+        println("The animal can walk")
+    }
+
+    fun sleep(){
+        println("The animal can sleep")
+    }
+
+}
+class Dog : Animal(){
+    fun bark(){
+        println("The dog can bark")
+    }
+}
+fun main(){
+    //object
+    var myDog=Dog()
+
+    myDog.bark()
+    myDog.walk()
+}

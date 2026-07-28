@@ -6,7 +6,7 @@ fun main() {
     val age = 17
     val weight = 50.0
 
-    // Strict if-else if-else structure
+    
     if (age < 17 && weight < 45.0) {
         println("You cant donate blood")
     } else if (age < 17) {
