@@ -1,5 +1,5 @@
 //inheritance in kotlin
-
+//is whereby a  child class obtains the behaviour of another class
 open class Animal{
     //properties
     var name = "Name"
